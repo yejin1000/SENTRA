@@ -1,0 +1,15 @@
+{
+  "services": [
+    {
+      "name": "backend",
+      "dockerfilePath": "./Dockerfile",
+      "port": 8000,
+      "env": {
+        "SUPABASE_URL": "your_supabase_url",
+        "SUPABASE_KEY": "your_supabase_key",
+        "SLACK_BOT_TOKEN": "your_slack_token",
+        "SLACK_SIGNING_SECRET": "your_slack_signing_secret"
+      }
+    }
+  ]
+}
